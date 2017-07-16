@@ -26,7 +26,7 @@ Incorrect password: "passowrd"
 ## Frequently Asked Questions:
 Q. It states "works with toriptables2". Can it work with any tor anonymizer?
 
-A. Short answer is yes.  Trust but verify. But, I have only tested and can support toriptables2 and [KillChain](https://github.com/ruped24/killchain).
+A. The short answer is yes.  Trust but verify. But, I have only tested and can support toriptables2 and [KillChain](https://github.com/ruped24/killchain).
 
 Q. Does it work on Windows?
 
