@@ -1,4 +1,4 @@
-## Troubleshooting startup errors
+## Troubleshooting Startup Errors
 ***
 
 
