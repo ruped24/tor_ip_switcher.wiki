@@ -20,7 +20,7 @@ Incorrect password: "passowrd"
 ```
 
 ### Fix:
-* Well... Duh.
+* Well... [PEBKAC](https://en.wikipedia.org/wiki/User_error).
 
 ***
 ## Frequently Asked Questions:
