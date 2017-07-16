@@ -30,4 +30,4 @@ A. Short answer is yes.  Trust but verify. But, I have only tested and can suppo
 
 Q. Does it work on Windows?
 
-A. Only if ControlPort and Hash-Password are setup correctly. It has been only tested on Linux.
+A. Only if the ControlPort and Hash-Password are setup correctly. It has been only tested on Linux.
