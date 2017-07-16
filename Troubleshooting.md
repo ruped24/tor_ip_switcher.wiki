@@ -9,7 +9,7 @@
 [12:38:08] Quitting.
 ```
 ### Fix:
-Tor service is not running. Start the tor daemon.
+* Tor service is not running. Start the tor daemon.
 
 ### Error:
 ```
@@ -20,4 +20,4 @@ Incorrect password: "passowrd"
 ```
 
 ### Fix:
-Well... Duh
+* Well... Duh
