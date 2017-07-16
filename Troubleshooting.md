@@ -2,7 +2,7 @@
 ***
 
 
-## Error:
+### Error:
 ```
 [12:38:08] TOR Switcher starting.
 [12:38:08] There was an error!
