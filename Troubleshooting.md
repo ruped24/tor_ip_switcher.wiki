@@ -10,6 +10,7 @@
 ```
 ### Fix:
 * Tor service is not running. Start the tor daemon.
+* Setup the [ControlPort](https://github.com/ruped24/tor_ip_switcher#setup-controlport) and password.
 
 ### Error:
 ```
