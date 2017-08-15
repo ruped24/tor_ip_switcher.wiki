@@ -1,6 +1,11 @@
+
 ## Troubleshooting Start Errors
 ***
 
+### Dependencies:
+```
+python-tk
+```
 
 ### Error:
 ```
