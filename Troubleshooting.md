@@ -26,6 +26,8 @@ Incorrect password: "passowrd"
 ```
 
 ### Fix:
+* When creating your password, put "quotes" around them to include white spaces.
+
 * Well... [PEBKAC](https://en.wikipedia.org/wiki/User_error)?
 
 ***
