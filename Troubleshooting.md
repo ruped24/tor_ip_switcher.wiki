@@ -27,7 +27,7 @@ Incorrect password: "passowrd"
 
 ### Fix:
 
-* Use the automated script [tips_setup.py](https://drive.google.com/file/d/16YmyR4qVzEFOUSDhbPIeX-nzOPoKMszH/view) to reset the password.
+* Use the automated script [tips_setup.py](https://github.com/ruped24/tor_ip_switcher#setup-controlport) to reset the password.
 
 * When creating your password, put "quotes" around it.
 
