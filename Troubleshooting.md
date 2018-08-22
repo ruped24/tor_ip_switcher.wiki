@@ -26,9 +26,10 @@ Incorrect password: "passowrd"
 ```
 
 ### Fix:
-* When creating your password, put "quotes" around it.
 
-* Try sending tor's daemon a SIGHUP `kill -HUP $(pidof tor)`.
+* Use the automated script [tips_setup.py](https://drive.google.com/file/d/16YmyR4qVzEFOUSDhbPIeX-nzOPoKMszH/view) to reset the password.
+
+* When creating your password, put "quotes" around it.
 
 * Or likely a [PEBKAC](https://en.wikipedia.org/wiki/User_error) issue.
 
