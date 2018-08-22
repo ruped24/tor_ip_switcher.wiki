@@ -4,7 +4,7 @@
 
 ### Dependencies:
 ```
-python-tk
+apt install tor python-tk
 ```
 
 ### Error:
