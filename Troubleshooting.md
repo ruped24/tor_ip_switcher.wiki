@@ -28,7 +28,7 @@ Incorrect password: "passowrd"
 ### Fix:
 * When creating your password, put "quotes" around it.
 
-* Did you for get the SIGHUP? `kill -HUP $(pidof tor)`
+* Did you forget the SIGHUP? `kill -HUP $(pidof tor)`
 
 * Or likely a [PEBKAC](https://en.wikipedia.org/wiki/User_error) issue.
 
