@@ -1,5 +1,5 @@
 
-## [Installation after downloading or cloning](https://github.com/ruped24/tor_ip_switcher/blob/master/README.md#setup-controlport) ##
+[**Installation after downloading or cloning**](https://github.com/ruped24/tor_ip_switcher/blob/master/README.md#setup-controlport)
 
 1. `sudo cp -var tor_ip_switcher.py /usr/local/bin/`
 
