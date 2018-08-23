@@ -42,3 +42,7 @@ A. The short answer is yes.  Trust but verify. But, I have only tested and can s
 Q. Does it work on Windows?
 
 A. Only if the ControlPort and Hash-Password are setup correctly. It has been only tested on Linux.
+
+Q. Can the tips_setup.py script work on Windows.
+
+A. No. The "tips" setup script is Linux only.
