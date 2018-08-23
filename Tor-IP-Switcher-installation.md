@@ -13,7 +13,7 @@
 
 ***
 
-**Running tips_setup configuration script:**
+[**Running tips_setup configuration script:**](https://drive.google.com/file/d/16YmyR4qVzEFOUSDhbPIeX-nzOPoKMszH/view)
 
 `[!] Usage: tips_setup.py <your_new_password>`
 
