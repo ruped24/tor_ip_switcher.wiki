@@ -7,6 +7,10 @@
 apt install tor python-tk
 ```
 
+```bash
+git clone https://github.com/ruped24/toriptables2
+```
+
 ### Error:
 ```
 [12:38:08] TOR Switcher starting.
