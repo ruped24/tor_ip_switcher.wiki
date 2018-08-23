@@ -19,15 +19,15 @@
 sudo python tips_setup.py "password"
 ```
 
- [✔] Tor config: Reloaded
+` [✔] Tor config: Reloaded`
  
- [✔] ControlPort: Enabled
+ `[✔] ControlPort: Enabled`
  
- [✔] ControlHashedPassword: Enabled
+ `[✔] ControlHashedPassword: Enabled`
  
- [✔] /etc/tor/torrc updated successfully!
+ `[✔] /etc/tor/torrc updated successfully!`
  
- [✙] Password set to: password
+ `[✙] Password set to: password`
  
- [✙] ControlHashedPassword: 16:421053E8E318398360201C8C98A641812BACF66404209B7CD9BA6F2408
+ `[✙] ControlHashedPassword: 16:421053E8E318398360201C8C98A641812BACF66404209B7CD9BA6F2408`
 
