@@ -18,7 +18,7 @@ git clone https://github.com/ruped24/toriptables2
 [12:38:08] Quitting.
 ```
 ### Fix:
-* Tor service is not running. Start the tor daemon.
+* Tor service is not running. [Start the tor daemon](https://github.com/ruped24/toriptables2/wiki/Optional-installation-methods-for-toriptables2.py#executing-toriptables2py-as-a-standalone-executable).
 * Setup the [ControlPort](https://github.com/ruped24/tor_ip_switcher#setup-controlport) and HashControlPassword.
 
 ### Error:
