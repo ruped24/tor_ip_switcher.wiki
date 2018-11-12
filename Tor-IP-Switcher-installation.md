@@ -20,6 +20,7 @@
 ```python
 sudo python tips_setup.py "password"
 ```
+`[?] Gathering torrc config information [?]`
 
  `[✔] Tor Config: Reloaded`
 
