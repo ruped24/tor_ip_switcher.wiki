@@ -40,6 +40,10 @@ Incorrect password: "passowrd"
 
 ***
 ## Frequently Asked Questions:
+Q. Why do I sometimes get a repeat IP address when set to 5 seconds.
+
+A . Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259). In my testing, 7 seconds seems to be the threshold.
+
 Q. It states "works with toriptables2". Can it work with any tor anonymizer?
 
 A. The short answer is yes.  Trust but verify. But, I have only tested and can support toriptables2 and [KillChain](https://github.com/ruped24/killchain).
