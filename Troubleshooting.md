@@ -56,3 +56,18 @@ A. Only if the ControlPort and Hash-Password are setup correctly. It has been on
 Q. Can the tips_setup.py script work on Windows.
 
 A. No. The "tips" setup script is Linux only.
+***
+## Extra tweaks for geeks:
+**Append the following lines in /etc/tor/torrc**.
+
+#If 0, CircuitBuildTimeout adaptive learning is disabled. (Default: 1)
+
+LearnCircuitBuildTimeout 0
+
+#Circuit that was first used at most NUM seconds ago
+
+MaxCircuitDirtiness 60
+
+#Every NUM seconds consider whether to build a new circuit
+
+NewCircuitPeriod 60
