@@ -42,7 +42,8 @@ Incorrect password: "passowrd"
 ## Frequently Asked Questions:
 Q. Why do I sometimes get a repeat IP address when set to _5_ seconds.
 
-A . "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)". In my testing, _7_ seconds seems to be the threshold.
+A . "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)". 
+In my testing, _7_ seconds seems to be the threshold. Ymmv (Your mileage may vary.)
 
 Q. It states "works with toriptables2". Can it work with any tor anonymizer?
 
