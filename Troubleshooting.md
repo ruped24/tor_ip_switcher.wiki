@@ -58,7 +58,7 @@ Q. Can the tips_setup.py script work on Windows.
 A. No. The "tips" setup script is Linux only.
 ***
 ## Advance tweaks for geeks:
-To automatically change your IP address every 60 seconds.
+To automatically change your IP address every 60 seconds. Trust, but verify.
 
 **Append the following lines in /etc/tor/torrc**.
 ```
