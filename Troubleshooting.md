@@ -42,7 +42,7 @@ Incorrect password: "passowrd"
 ## Frequently Asked Questions:
 Q. Why do I sometimes get a repeat IP address when set to _5_ seconds.
 
-A . In my testing (with [tips](https://github.com/ruped24/tor_ip_switcher#tor_ip_switcher) + [tweaks](https://github.com/ruped24/tor_ip_switcher/wiki/Troubleshooting/_edit#advance-tweaks-for-geeks)), _7_ seconds seems to be the threshold. Ymmv (Your mileage may vary).
+A . In my testing (with [tips](https://github.com/ruped24/tor_ip_switcher#tor_ip_switcher) + tweaks), _7_ seconds seems to be the threshold. Ymmv (Your mileage may vary).
 
 Q. It states "works with toriptables2". Can it work with any tor anonymizer?
 
