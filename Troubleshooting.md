@@ -17,7 +17,7 @@ git clone https://github.com/ruped24/toriptables2
 [12:38:08] There was an error!
 [12:38:08] Quitting.
 ```
-### Fix:
+### The Fix:
 * Tor service is not running. Start [toriptables2.py](https://github.com/ruped24/toriptables2/wiki/Optional-installation-methods-for-toriptables2.py#executing-toriptables2py-as-a-standalone-executable).
 * Setup the [ControlPort](https://github.com/ruped24/tor_ip_switcher#setup-controlport) and HashControlPassword.
 * Purge and re-install _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/ac44e70ffc047941d196596dd651019c054b7faf/src/config/torrc.sample.in) to work properly.
@@ -30,7 +30,7 @@ Incorrect password: "passowrd"
 [12:40:34] Quitting.
 ```
 
-### Fix:
+### The Fix:
 
 * Use the automated script [tips_setup.py](https://github.com/ruped24/tor_ip_switcher/wiki/Tor-IP-Switcher-installation) to reset the password.
 
