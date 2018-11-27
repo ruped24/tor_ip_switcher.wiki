@@ -61,7 +61,7 @@ Q. Is there another way to set the Tor IP changing interval without using tor_ip
 A. Yes. See Advance tweaks below.  Note: "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)"., Ymmv.
 ***
 ## Advance tweaks for geeks:
-Tor will automatically change your IP address every 60 seconds.
+To make Tor automatically change your IP address every 60 seconds.
 
 **Append the following lines in /etc/tor/torrc**.
 ```
