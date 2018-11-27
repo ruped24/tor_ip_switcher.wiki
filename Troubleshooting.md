@@ -43,7 +43,9 @@ Incorrect password: "passowrd"
 Q. Why do I sometimes get a repeat IP address when set to _5_ seconds.
 
 A . "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)". 
-In my testing, _7_ seconds seems to be the threshold. Ymmv (Your mileage may vary).
+In my testing (with tips), _7_ seconds seems to be the threshold. 
+
+* Ymmv (Your mileage may vary)
 
 Q. It states "works with toriptables2". Can it work with any tor anonymizer?
 
@@ -56,6 +58,10 @@ A. Only if the ControlPort and Hash-Password are setup correctly. It has been on
 Q. Can the tips_setup.py script work on Windows.
 
 A. No. The "tips" setup script is Linux only.
+
+Q. Is there another way to set the Tor IP changing interval without using tor_ip_switcher?
+
+A. Yes. See Advance tweaks below.  Note: 10 secs is the minimum setting..., Ymmv.
 ***
 ## Advance tweaks for geeks:
 To automatically change your IP address every 60 seconds.
