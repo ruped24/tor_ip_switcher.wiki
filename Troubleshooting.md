@@ -46,7 +46,7 @@ A . In my testing (with tips), _7_ seconds seems to be the threshold. Ymmv (Your
 
 Q. It states "works with toriptables2". Can it work with any tor anonymizer?
 
-A. The short answer is yes.  Trust but verify. But, I have only tested and can support toriptables2 and [KillChain](https://github.com/ruped24/killchain).
+A. The short answer is yes. But, I have only tested and can support toriptables2 and [KillChain](https://github.com/ruped24/killchain).
 
 Q. Does it work on Windows?
 
