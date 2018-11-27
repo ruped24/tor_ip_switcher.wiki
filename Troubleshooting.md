@@ -56,7 +56,7 @@ Q. Can the tips_setup.py script work on Windows.
 
 A. No. The "tips" setup script is Linux only.
 
-Q. Is there another way to set the Tor IP changing interval without using tor_ip_switcher?
+Q. Is there another way to set Tor's IP address changing interval without using tor_ip_switcher?
 
 A. Yes. See Advance tweaks below.  Note: "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)"., Ymmv.
 ***
