@@ -63,7 +63,7 @@ A. Yes. See Advance tweaks below.  Note: "Looks like it's got a [10-second minim
 ## Advance tweaks for geeks:
 To make Tor automatically change your IP address every 60 seconds.
 
-**Append the following lines below in /etc/tor/torrc**.
+**Append the following lines below in /etc/tor/torrc:**
 
 * Don't forget to send tor's daemon process SIGHUP to reload the configuration.
 
