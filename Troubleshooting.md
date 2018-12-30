@@ -18,6 +18,7 @@ git clone https://github.com/ruped24/toriptables2
 [12:38:08] Quitting.
 ```
 ### The Fix:
+* Upgrade to the latest version of [tor_ip_switcher.py](https://github.com/ruped24/tor_ip_switcher).
 * Tor service is not running. Start [toriptables2.py](https://github.com/ruped24/toriptables2/wiki/Optional-installation-methods-for-toriptables2.py#executing-toriptables2py-as-a-standalone-executable).
 * Setup the [ControlPort](https://github.com/ruped24/tor_ip_switcher#setup-controlport) and HashControlPassword.
 * Purge and re-install _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/ac44e70ffc047941d196596dd651019c054b7faf/src/config/torrc.sample.in) to work properly.
