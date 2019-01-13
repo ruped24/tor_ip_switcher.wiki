@@ -1,4 +1,4 @@
-**Dependencies:**
+**[Dependencies:](https://github.com/ruped24/toriptables2)**
 
 1. `apt install tor python-tk`
 
