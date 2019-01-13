@@ -2,7 +2,7 @@
 
 1. `apt install tor python-tk`
 
-` `[2](https://github.com/ruped24/toriptables2/wiki/Optional-Installation-methods-for-toriptables2.py). `git clone https://github.com/ruped24/toriptables2`
+`  `[2](https://github.com/ruped24/toriptables2/wiki/Optional-Installation-methods-for-toriptables2.py). ` git clone https://github.com/ruped24/toriptables2`
 
 
 [**Installation after downloading or cloning**](https://github.com/ruped24/tor_ip_switcher/blob/master/README.md#setup-controlport)
