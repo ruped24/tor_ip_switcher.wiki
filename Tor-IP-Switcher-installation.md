@@ -1,8 +1,8 @@
 **Dependencies:**
 
-`apt install tor python-tk`
+1. `apt install tor python-tk`
 
-`git clone https://github.com/ruped24/toriptables2`
+1. `git clone https://github.com/ruped24/toriptables2`
 
 
 [**Installation after downloading or cloning**](https://github.com/ruped24/tor_ip_switcher/blob/master/README.md#setup-controlport)
