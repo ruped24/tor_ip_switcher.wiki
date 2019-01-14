@@ -33,7 +33,7 @@ Incorrect password: "passowrd"
 
 ### The Fix:
 
-* Use the automated script [tips_setup.py](https://github.com/ruped24/tor_ip_switcher/wiki/Tor-IP-Switcher-installation) to reset the password.
+* Use the automated script [tips_setup.py](https://github.com/ruped24/tor_ip_switcher) to reset the password.
 
 * When creating a "password with spaces", put "quotes" around it.
 
