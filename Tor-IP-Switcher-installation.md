@@ -24,17 +24,4 @@
 ```python
 sudo python tips_setup.py "password"
 ```
-`[?] Gathering torrc config information [?]`
-
- `[✔] Tor Config: Reloaded`
-
- `[✔] ControlPort 9051: Enabled`
-
- `[✔] HashedControlPassword: Enabled`
-
- `[✔] /etc/tor/torrc: Updated successfully`
-
- `[✙] Password set to: password`
-
- `[✙] HashedControlPassword: 16:9FDCE72FFBEB724D60D36D42C4CE483856C3EADEDD67995E1304230D86`
 
