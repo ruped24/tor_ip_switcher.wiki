@@ -17,6 +17,8 @@
 
 1. `cd ~`
 
+1. [Usage](https://github.com/ruped24/tor_ip_switcher#usage)
+
 ***
 
 [**Running tips_setup configuration script:**](https://drive.google.com/file/d/16YmyR4qVzEFOUSDhbPIeX-nzOPoKMszH/view)
