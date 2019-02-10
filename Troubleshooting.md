@@ -41,25 +41,25 @@ Incorrect password: "passowrd"
 
 ***
 ## Frequently Asked Questions:
-Q. Why do I sometimes get a repeat IP address when set to _5_ seconds.
+> Why do I sometimes get a repeat IP address when set to _5_ seconds.
 
-A . In my testing (with [tips](https://github.com/ruped24/tor_ip_switcher#tor_ip_switcher) + tweaks), _7_ seconds seems to be the threshold. Ymmv (Your mileage may vary).
+ In my testing (with [tips](https://github.com/ruped24/tor_ip_switcher#tor_ip_switcher) + tweaks), _7_ seconds seems to be the threshold. Ymmv (Your mileage may vary).
 
-Q. It states "works with toriptables2". Can it work with any tor anonymizer?
+> It states "works with toriptables2". Can it work with any tor anonymizer?
 
-A. The short answer is yes. But, I have only tested and can support toriptables2 and [KillChain](https://github.com/ruped24/killchain).
+ The short answer is yes. But, I have only tested and can support toriptables2 and [KillChain](https://github.com/ruped24/killchain).
 
-Q. Does it work on Windows?
+> Does it work on Windows?
 
-A. Only if the ControlPort and Hash-Password are setup correctly. It has been only tested on Linux.
+ Only if the ControlPort and Hash-Password are setup correctly. It has been only tested on Linux.
 
-Q. Can the tips_setup.py script work on Windows.
+> Can the tips_setup.py script work on Windows.
 
-A. No. The "tips" setup script is Linux only.
+ No. The "tips" setup script is Linux only.
 
-Q. Is there another way to set Tor's IP address changing interval without using tor_ip_switcher?
+> Is there another way to set Tor's IP address changing interval without using tor_ip_switcher?
 
-A. Yes. See Advance tweaks below.  Note: "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)"., Ymmv.
+ Yes. See Advance tweaks below.  Note: "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)"., Ymmv.
 ***
 ## Advance tweaks for geeks:
 To make Tor automatically change your IP address every 60 seconds.
