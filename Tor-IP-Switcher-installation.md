@@ -17,6 +17,8 @@
 
 1. `cd ~`
 
+1. [Usage](https://drive.google.com/file/d/1WR2mALkhO34PW2YK_CFJsLM7xnaeLK8w/view)
+
 ***
 
 [**Running tips_setup configuration script:**](https://drive.google.com/file/d/16YmyR4qVzEFOUSDhbPIeX-nzOPoKMszH/view)
