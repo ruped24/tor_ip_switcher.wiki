@@ -43,7 +43,7 @@ Incorrect password: "passowrd"
 ## Frequently Asked Questions:
 > Why do I sometimes get a repeat IP address when set to _5_ seconds.
 
- In my testing (with [tips](https://github.com/ruped24/tor_ip_switcher#tor_ip_switcher) + tweaks), _7_ seconds seems to be the threshold. Ymmv (Your mileage may vary).
+ In my testing, _7_ seconds seems to be the threshold. Ymmv (Your mileage may vary).
 
 > It states "works with toriptables2". Can it work with any tor anonymizer?
 
@@ -56,26 +56,3 @@ Incorrect password: "passowrd"
 > Can the tips_setup.py script work on Windows.
 
  No. The "tips" setup script is Linux only.
-
-> Is there another way to set Tor's IP address changing interval without using tor_ip_switcher?
-
- Yes. See Advance tweaks below.  Note: "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)"., Ymmv.
-***
-## Advance tweaks for geeks:
-To make Tor automatically change your IP address every 60 seconds.
-
-**Append the following lines below in /etc/tor/torrc:**
-
-* Don't forget to send tor's daemon process SIGHUP to reload the configuration.
-
-```
-## If 0, CircuitBuildTimeout adaptive learning is disabled. (Default: 1)
-LearnCircuitBuildTimeout 0
-
-## Circuit that was first used at most NUM seconds ago
-MaxCircuitDirtiness 60
-
-## Every NUM seconds consider whether to build a new circuit
-NewCircuitPeriod 60
-```
-#### Trust, but verify.
