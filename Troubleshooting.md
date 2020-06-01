@@ -18,6 +18,7 @@ git clone https://github.com/ruped24/toriptables2
 [11:11:51] There was an error: Extra data: line 1 column 7 - line 1 column 14 (char 6 - 13).
 [11:11:51] Quitting.
 ```
+### The Fix:
 * Upgrade to the latest version of [tor_ip_switcher.py](https://github.com/ruped24/tor_ip_switcher). 
 
 * **Updated Saturday 30 May 2020, 3:37 PM UTC**.
