@@ -17,8 +17,16 @@ git clone https://github.com/ruped24/toriptables2
 [12:38:08] There was an error!
 [12:38:08] Quitting.
 ```
+### Error: [[Fixed]](https://github.com/ruped24/tor_ip_switcher/commit/d4df974fd625c542d517dcf4e9cd9eefd3cbac88)
+```
+[11:11:50] TOR Switcher starting.
+[11:11:50] AUTHENTICATE accepted.
+[11:11:51] There was an error: Extra data: line 1 column 7 - line 1 column 14 (char 6 - 13).
+[11:11:51] Quitting.
+```
+* Upgrade to the latest version of [tor_ip_switcher.py](https://github.com/ruped24/tor_ip_switcher). **Updated Saturday 30 May 2020, 3:37 PM UTC**.
+
 ### The Fix:
-* Upgrade to the latest version of [tor_ip_switcher.py](https://github.com/ruped24/tor_ip_switcher).
 * Tor service is not running. Start [toriptables2.py](https://github.com/ruped24/toriptables2/wiki/Optional-installation-methods-for-toriptables2.py#executing-toriptables2py-as-a-standalone-executable).
 * Setup the [ControlPort](https://github.com/ruped24/tor_ip_switcher#setup-controlport) and HashControlPassword.
 * Purge and re-install _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/ac44e70ffc047941d196596dd651019c054b7faf/src/config/torrc.sample.in) to work properly.
