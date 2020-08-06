@@ -2,7 +2,7 @@
 
 1. `apt install tor python-tk`
 
-`  `[2](https://github.com/ruped24/toriptables2/wiki/Optional-Installation-methods-for-toriptables2.py#executing-toriptables2py-as-a-standalone-executable). ` git clone https://github.com/ruped24/toriptables2`
+`  `[2](https://github.com/ruped24/toriptables2/wiki/Optional-Installation-methods-for-toriptables2.py#git-clone-installation). ` git clone https://github.com/ruped24/toriptables2`
 
 
 [**Installation after downloading or cloning**](https://drive.google.com/file/d/1WR2mALkhO34PW2YK_CFJsLM7xnaeLK8w/view)
