@@ -10,13 +10,13 @@
 
 1. `git clone https://github.com/ruped24/tor_ip_switcher.git`
 
-1. `cd tor_ip_switcher`
+2. `cd tor_ip_switcher`
 
-1. `sudo mv tor_ip_switcher.py /usr/local/bin/`
+3. `sudo mv tor_ip_switcher.py /usr/local/bin/`
 
-1. `sudo python tips_setup.py "password"`
+` `[**4**](https://github.com/ruped24/tor_ip_switcher#setup-controlport). `sudo python tips_setup.py "password"`
 
-1. `cd -`
+5. `cd -`
 
-1. [Usage](https://github.com/ruped24/tor_ip_switcher#usage)
+6. [Usage](https://github.com/ruped24/tor_ip_switcher#usage)
 
