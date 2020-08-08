@@ -5,8 +5,10 @@
 `  `[**2**](https://github.com/ruped24/toriptables2/wiki/Optional-Installation-methods-for-toriptables2.py#git-clone-installation). ` git clone https://github.com/ruped24/toriptables2`
 
 
-[**Installation after cloning:**](https://drive.google.com/file/d/1WR2mALkhO34PW2YK_CFJsLM7xnaeLK8w/view)
 
+
+
+[**Installation after cloning:**](https://drive.google.com/file/d/1WR2mALkhO34PW2YK_CFJsLM7xnaeLK8w/view)
 
 1. `git clone https://github.com/ruped24/tor_ip_switcher.git`
 
@@ -20,3 +22,6 @@
 
 6. [Usage](https://github.com/ruped24/tor_ip_switcher#usage)
 
+**tor_ip_switcher one line installer:**
+
+`git clone https://github.com/ruped24/tor_ip_switcher.git && cd tor_ip_switcher && sudo mv tor_ip_switcher.py /usr/local/bin/ && sudo python tips_setup.py "password" && cd -`
