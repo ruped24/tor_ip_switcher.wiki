@@ -1,12 +1,15 @@
+
+**Easy one-liner Tor IP Switcher installation:**
+
+`git clone https://github.com/ruped24/tor_ip_switcher.git && cd tor_ip_switcher && sudo mv tor_ip_switcher.py /usr/local/bin/ && sudo python tips_setup.py "password" && cd -`
+
+***
+
 **[Dependencies:](https://github.com/ruped24/toriptables2#toriptables2)**
 
 1. `apt install tor python-tk`
 
 `  `[**2**](https://github.com/ruped24/toriptables2/wiki/Optional-Installation-methods-for-toriptables2.py#git-clone-installation). ` git clone https://github.com/ruped24/toriptables2`
-
-
-
-
 
 [**Installation after cloning:**](https://drive.google.com/file/d/1WR2mALkhO34PW2YK_CFJsLM7xnaeLK8w/view)
 
@@ -22,8 +25,3 @@
 
 6. [Usage](https://github.com/ruped24/tor_ip_switcher#usage)
 
-***
-
-**One-liner Tor IP Switcher installation:**
-
-`git clone https://github.com/ruped24/tor_ip_switcher.git && cd tor_ip_switcher && sudo mv tor_ip_switcher.py /usr/local/bin/ && sudo python tips_setup.py "password" && cd -`
