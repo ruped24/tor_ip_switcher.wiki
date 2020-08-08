@@ -22,6 +22,8 @@
 
 6. [Usage](https://github.com/ruped24/tor_ip_switcher#usage)
 
-**tor_ip_switcher one line installer:**
+***
+
+**One-liner Tor IP Switcher installation:**
 
 `git clone https://github.com/ruped24/tor_ip_switcher.git && cd tor_ip_switcher && sudo mv tor_ip_switcher.py /usr/local/bin/ && sudo python tips_setup.py "password" && cd -`
