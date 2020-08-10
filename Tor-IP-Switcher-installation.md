@@ -1,5 +1,19 @@
 
 ## **[Git clone installation:](https://drive.google.com/file/d/1x2KopJ_1KWqCMyqm-t_fZdLI48ksqcXx/view?usp=sharing)**
+
+<details><summary>Expand for git clone commands</summary>
+<br>
+
+1. `git clone https://github.com/ruped24/tor_ip_switcher.git`
+
+1. `cd tor_ip_switcher`
+
+1. `sudo mv tor_ip_switcher.py /usr/local/bin/`
+
+1. `cd -`
+
+</details>
+
 **Tor IP Switcher one-liner** 
 
 ```bash
@@ -30,6 +44,3 @@ sudo apt-get update && sudo apt-get -y install python-tk && git clone https://gi
 
 6. [Usage](https://github.com/ruped24/tor_ip_switcher#usage)
 
----
-
-**Now you should be cooking with gas :sunglasses:**
