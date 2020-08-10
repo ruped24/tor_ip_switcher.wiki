@@ -1,5 +1,6 @@
 
-## **[Git clone one-liner Tor IP Switcher installation:](https://drive.google.com/file/d/1x2KopJ_1KWqCMyqm-t_fZdLI48ksqcXx/view?usp=sharing)**
+## **[Git clone installation:](https://drive.google.com/file/d/1x2KopJ_1KWqCMyqm-t_fZdLI48ksqcXx/view?usp=sharing)**
+**Tor IP Switcher one-liner** 
 
 ```bash
 sudo apt-get update && sudo apt-get -y install python-tk && git clone https://github.com/ruped24/tor_ip_switcher.git && cd tor_ip_switcher && sudo mv tor_ip_switcher.py /usr/local/bin/ && sudo python tips_setup.py "password" && cd -
