@@ -13,7 +13,7 @@
 
 </details>
 
-**Tor IP Switcher one-liner** 
+:black_medium_small_square: Tor IP Switcher one-liner 
 
 ```bash
 sudo apt-get update && sudo apt-get -y install python-tk && git clone https://github.com/ruped24/tor_ip_switcher.git && cd tor_ip_switcher && sudo mv tor_ip_switcher.py /usr/local/bin/ && sudo python tips_setup.py "password" && cd -
