@@ -48,7 +48,7 @@ sudo apt-get update && sudo apt-get -y install python-tk && git clone https://gi
 
 ---
 
-### [Usage:](https://github.com/ruped24/tor_ip_switcher#usage)
+### [Usage:](https://drive.google.com/file/d/0B79r4wTVj-CZOGJadlBtWWxPWFk/view)
 `tor_ip_switcher.py`
 
 ---
