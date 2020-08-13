@@ -11,7 +11,7 @@ apt install tor python-tk
 git clone https://github.com/ruped24/toriptables2
 ```
 
-### Error: ~~[[Fixed]](https://github.com/ruped24/tor_ip_switcher/commit/d4df974fd625c542d517dcf4e9cd9eefd3cbac88)~~
+### ~~[[Fixed]](https://github.com/ruped24/tor_ip_switcher/commit/d4df974fd625c542d517dcf4e9cd9eefd3cbac88)~~
 ```
 [11:11:50] TOR Switcher starting.
 [11:11:50] AUTHENTICATE accepted.
