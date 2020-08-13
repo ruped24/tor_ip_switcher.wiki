@@ -11,6 +11,10 @@ apt install tor python-tk
 git clone https://github.com/ruped24/toriptables2
 ```
 
+## Start Errors:
+<details><summary>Expand for start errors</summary>
+<br>
+
 ### ~~[[Fixed]](https://github.com/ruped24/tor_ip_switcher/commit/d4df974fd625c542d517dcf4e9cd9eefd3cbac88)~~
 ```
 [11:11:50] TOR Switcher starting.
@@ -51,8 +55,15 @@ Incorrect password: "passowrd"
 
 * Or likely a [PEBKAC](https://en.wikipedia.org/wiki/User_error) issue.
 
+</details>
+
 ***
+
 ## Frequently Asked Questions:
+<details><summary>Expand for Frequently Asked Questions</summary>
+
+## FAQ:
+
 > Why do I sometimes get a repeat IP address when set to _5_ seconds.
 
  In my testing, _7_ seconds seems to be the threshold. Ymmv (Your mileage may vary).
@@ -68,3 +79,7 @@ Incorrect password: "passowrd"
 > Can the tips_setup.py script work on Windows.
 
  No. The "tips" setup script is Linux only.
+
+</details>
+
+---
