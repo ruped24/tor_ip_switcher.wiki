@@ -78,7 +78,7 @@ Incorrect password: "passowrd"
 
 > Can the tips_setup.py script work on Windows.
 
- No. The "tips" setup script is Linux only.
+ No. The "tips_setup" script is Linux only.
 
 </details>
 
