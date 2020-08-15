@@ -1,6 +1,6 @@
 ---
 
-## **[Git clone installation:](https://drive.google.com/file/d/1x2KopJ_1KWqCMyqm-t_fZdLI48ksqcXx/view?usp=sharing)**
+## **[Git clone installation](https://drive.google.com/file/d/1x2KopJ_1KWqCMyqm-t_fZdLI48ksqcXx/view?usp=sharing):**
 
 <details><summary>Expand for git clone commands</summary>
 
@@ -22,7 +22,7 @@ sudo apt-get update && sudo apt-get -y install python-tk && git clone https://gi
 
 ***
 
-## **[Dependencies:](https://github.com/ruped24/toriptables2#toriptables2)**
+## **[Dependencies](https://github.com/ruped24/toriptables2#toriptables2):**
 
 1. `apt install tor python-tk`
 
@@ -30,7 +30,7 @@ sudo apt-get update && sudo apt-get -y install python-tk && git clone https://gi
 
 ---
 
-## [**Manual installation and setup:**](https://drive.google.com/file/d/1WR2mALkhO34PW2YK_CFJsLM7xnaeLK8w/view)
+## [**Manual installation and setup**](https://drive.google.com/file/d/1WR2mALkhO34PW2YK_CFJsLM7xnaeLK8w/view):
 <details>
 <summary>Expand for manual installation and setup commands</summary>
 <br>
@@ -49,7 +49,7 @@ sudo apt-get update && sudo apt-get -y install python-tk && git clone https://gi
 
 ---
 
-### [Usage:](https://drive.google.com/file/d/0B79r4wTVj-CZOGJadlBtWWxPWFk/view)
+### [Usage](https://drive.google.com/file/d/0B79r4wTVj-CZOGJadlBtWWxPWFk/view):
 `tor_ip_switcher.py`
 
 ---
