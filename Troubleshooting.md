@@ -3,6 +3,8 @@
 ***
 
 ### Dependencies:
+<details><summary>Expand for dependencies</summary>
+
 ```
 apt install tor python-tk
 ```
@@ -10,6 +12,7 @@ apt install tor python-tk
 ```bash
 git clone https://github.com/ruped24/toriptables2
 ```
+</details>
 
 ## Start Errors:
 <details><summary>Expand for start errors</summary>
