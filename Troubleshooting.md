@@ -1,7 +1,4 @@
 
-## Troubleshooting
-***
-
 ## Dependencies:
 <details><summary>Expand for dependencies</summary>
 
