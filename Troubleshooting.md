@@ -2,7 +2,7 @@
 ## Troubleshooting Start Errors
 ***
 
-### Dependencies:
+## Dependencies:
 <details><summary>Expand for dependencies</summary>
 
 ```
