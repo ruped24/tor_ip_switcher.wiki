@@ -14,6 +14,8 @@ git clone https://github.com/ruped24/toriptables2
 ```
 </details>
 
+---
+
 ## Start Errors:
 <details><summary>Expand for start errors</summary>
 <br>
