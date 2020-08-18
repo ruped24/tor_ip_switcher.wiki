@@ -1,6 +1,7 @@
 ---
 ## Dependencies:
 <details><summary>Expand for dependencies</summary>
+<br>
 
 ```
 apt install tor python-tk
@@ -15,7 +16,6 @@ git clone https://github.com/ruped24/toriptables2
 
 ## Start Errors:
 <details><summary>Expand for start errors</summary>
-<br>
 
 ### ~~[[Fixed]](https://github.com/ruped24/tor_ip_switcher/commit/d4df974fd625c542d517dcf4e9cd9eefd3cbac88)~~
 ```
