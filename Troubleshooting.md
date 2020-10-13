@@ -64,7 +64,7 @@ Incorrect password: "passowrd"
 <details><summary>Expand for iptables failed to initialize nft</summary>
 <br>
 
-[► TorIptables2 Failed to initialize nft](https://github.com/ruped24/toriptables2/wiki/Troubleshooting#iptables-failed-to-initialize-nft)
+[► TorIptables2 Failed to initialize nft](https://github.com/ruped24/tor_ip_switcher/issues/3)
 
 </details>
 
