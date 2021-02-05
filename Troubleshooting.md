@@ -1,3 +1,9 @@
+***
+```diff
+- Please Note 02/05/2021: http://check.torproject.org/ is temporarily down or offline.
+```
+
+
 ---
 ## Dependencies:
 <details><summary>Expand for dependencies</summary>
