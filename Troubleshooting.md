@@ -1,3 +1,13 @@
+**Note Python dependencies:**
+
+`
+sudo python3 tips_setup.py
+`
+
+`
+python2.7 tor_ip_switcher.py 
+`
+
 ***
 
 ## Dependencies:
