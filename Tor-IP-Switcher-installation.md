@@ -41,7 +41,7 @@ sudo apt-get update && sudo apt-get -y install python-tk && git clone https://gi
 
 3. `sudo mv tor_ip_switcher.py /usr/local/bin/`
 
-` `[**4**](https://github.com/ruped24/tor_ip_switcher#setup-controlport). `sudo python tips_setup.py "password"`
+` `[**4**](https://github.com/ruped24/tor_ip_switcher#setup-controlport). `sudo python3 tips_setup.py "password"`
 
 5. `cd -`
 
