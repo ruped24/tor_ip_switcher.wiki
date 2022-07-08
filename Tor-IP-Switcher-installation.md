@@ -1,6 +1,6 @@
-## **[AppImage installation](https://github.com/ruped24/tor_ip_switcher/releases/tag/v2.7):**
+## **[AppImage installation](https://github.com/ruped24/tor_ip_switcher/releases/tag/v2.7)**
 
-## **[Git clone installation](https://drive.google.com/file/d/1x2KopJ_1KWqCMyqm-t_fZdLI48ksqcXx/view?usp=sharing):**
+## **[Git clone installation](https://drive.google.com/file/d/1x2KopJ_1KWqCMyqm-t_fZdLI48ksqcXx/view?usp=sharing)**
 
 <details><summary>Expand for git clone commands</summary>
 
@@ -53,3 +53,7 @@ sudo apt-get update && sudo apt-get -y install python-tk && git clone https://gi
 `python2.7 tor_ip_switcher.py`
 
 ---
+
+```diff
+! tor_ip_switcher-x86_64.AppImage is now available.
+```
