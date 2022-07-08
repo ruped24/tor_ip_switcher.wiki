@@ -104,3 +104,7 @@ Incorrect password: "passowrd"
 </details>
 
 ---
+
+```diff
+! tor_ip_switcher-x86_64.AppImage AppImages are now available.
+```
