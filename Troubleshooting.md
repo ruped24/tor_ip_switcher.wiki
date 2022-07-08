@@ -1,6 +1,8 @@
+**No Python dependencies:**
 
-**[tor_ip_switcher ELF 64-bit one file executable](https://github.com/ruped24/tor_ip_switcher/releases/tag/v2.7)**.
+**[tor_ip_switcher ELF 64-bit one file executable](https://github.com/ruped24/tor_ip_switcher/releases/tag/v2.7)**
 
+---
 
 **Note Python dependencies:**
 
