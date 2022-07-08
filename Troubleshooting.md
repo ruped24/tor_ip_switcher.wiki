@@ -1,3 +1,7 @@
+```diff
+! tor_ip_switcher-x86_64.AppImage is now available.
+```
+
 **Note Python dependencies:**
 
 `
@@ -105,6 +109,3 @@ Incorrect password: "passowrd"
 
 ---
 
-```diff
-! tor_ip_switcher-x86_64.AppImage is now available.
-```
