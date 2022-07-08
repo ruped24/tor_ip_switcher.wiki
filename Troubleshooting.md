@@ -106,5 +106,5 @@ Incorrect password: "passowrd"
 ---
 
 ```diff
-! tor_ip_switcher-x86_64.AppImage AppImages are now available.
+! tor_ip_switcher-x86_64.AppImage is now available.
 ```
