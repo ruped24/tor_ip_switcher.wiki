@@ -1,6 +1,4 @@
-```diff
-! tor_ip_switcher-x86_64.AppImage is now available
-```
+
 **[tor_ip_switcher ELF 64-bit one file executable](https://github.com/ruped24/tor_ip_switcher/releases/tag/v2.7)**.
 
 
@@ -111,3 +109,6 @@ Incorrect password: "passowrd"
 
 ---
 
+```diff
+! tor_ip_switcher-x86_64.AppImage is now available
+```
