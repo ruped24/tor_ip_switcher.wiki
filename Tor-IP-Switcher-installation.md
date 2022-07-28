@@ -49,7 +49,7 @@ sudo apt-get update && sudo apt-get -y install python-tk && git clone https://gi
 
 ---
 
-### [Usage](https://drive.google.com/file/d/1WR2mALkhO34PW2YK_CFJsLM7xnaeLK8w/view?usp=sharing):
+### Usage:
 `python2 tor_ip_switcher.py`
 
 ---
