@@ -16,7 +16,7 @@ Test Latency: `time toriptables2.py --ip`
 
 ---
 
-**No Python dependencies:** :smiley: 
+**No Python dependencies:**
 
 **[tor_ip_switcher ELF 64-bit one file executable](https://github.com/ruped24/tor_ip_switcher/releases/tag/v2.7)**
 
