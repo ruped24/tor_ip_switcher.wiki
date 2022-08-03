@@ -1,3 +1,19 @@
+**Experiencing high latency!**
+
+:warning:  Check **Tor's IP Endpoint**. :angry:
+
+<details><summary>Expand To Check Dashboard</summary>
+<br>
+
+| Status | Active | IP API Endpoint | Failover | Method | 
+| :---: | :---: | --- |:---: | --- |
+| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L106) | https://check.torproject.org/api/ip |:white_check_mark: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
+| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L114) |  https://ifconfig.me |:heavy_check_mark: |  <ul><li>- [ ] cURL</li><li> - [ ] JSON</li><li>- [x] WGET</li></ul> |
+
+</details>
+
+---
+
 **No Python dependencies:** :smiley: 
 
 **[tor_ip_switcher ELF 64-bit one file executable](https://github.com/ruped24/tor_ip_switcher/releases/tag/v2.7)**
