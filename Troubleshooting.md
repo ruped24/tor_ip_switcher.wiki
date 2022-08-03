@@ -5,6 +5,8 @@
 <details><summary>Expand To Check Dashboard</summary>
 <br>
 
+Test Latency: `time toriptables2.py --ip`
+
 | Status | Active | IP API Endpoint | Failover | Method | 
 | :---: | :---: | --- |:---: | --- |
 | :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L106) | https://check.torproject.org/api/ip |:white_check_mark: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
