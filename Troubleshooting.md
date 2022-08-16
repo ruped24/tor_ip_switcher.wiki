@@ -22,7 +22,19 @@ Test Latency: `time toriptables2.py --ip`
 
 ---
 
-**Note Python dependencies:**
+### Dependencies:
+<details><summary>Expand for dependencies</summary>
+<br>
+
+```bash
+apt install tor python-tk
+```
+
+```bash
+git clone https://github.com/ruped24/toriptables2
+```
+
+**Python version dependencies:**
 
 `
 sudo python3 tips_setup.py
@@ -32,24 +44,11 @@ sudo python3 tips_setup.py
 python2 tor_ip_switcher.py 
 `
 
-***
-
-## Dependencies:
-<details><summary>Expand for dependencies</summary>
-<br>
-
-```
-apt install tor python-tk
-```
-
-```bash
-git clone https://github.com/ruped24/toriptables2
-```
 </details>
 
 ---
 
-## Start Errors:
+### Start Errors:
 <details><summary>Expand for start errors</summary>
 
 ### Error:
