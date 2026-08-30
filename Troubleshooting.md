@@ -8,7 +8,7 @@ Test Latency: `time toriptables2.py --ip`
 | Status | Active | IP API Endpoint | Failover | Method | 
 | :---: | :---: | --- |:---: | --- |
 | :green_circle: | [Yes](https://github.com/ruped24/tor_ip_switcher/blob/67d3b8855e070a78350dd9b03730776941f478d7/tor_ip_switcher.py#L120) | https://check.torproject.org/api/ip |:white_check_mark: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
-| :green_circle: | [Yes](https://github.com/ruped24/tor_ip_switcher/blob/67d3b8855e070a78350dd9b03730776941f478d7/tor_ip_switcher.py#L122) |  https://ident.me |:heavy_check_mark: |  <ul><li>- [ ] cURL</li><li> - [ ] JSON</li><li>- [x] WGET</li></ul> |
+| :green_circle: | [Yes](https://github.com/ruped24/tor_ip_switcher/blob/9d5f2575658feb5d71ebcaa805207092aa947822/tor_ip_switcher.py#L122) |  https://ident.me |:heavy_check_mark: |  <ul><li>- [ ] cURL</li><li> - [ ] JSON</li><li>- [x] WGET</li></ul> |
 
 </details>
 
